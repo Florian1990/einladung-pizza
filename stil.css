@@ -27,7 +27,8 @@ button:hover{background:var(--kaese)}
 .infos{background:var(--mehl);padding-bottom:4.5rem}
 .tropfen{display:block;width:100%;height:clamp(4rem,10vw,7.5rem);fill:var(--tomate);margin-top:-1px}
 .medium{margin-block:2.5rem 0}
-.medium img,.medium video{display:block;width:100%;max-height:80vh;object-fit:contain;border-radius:1.25rem}
+.medium img,.medium video{display:block;width:auto;max-width:100%;height:auto;max-height:90vh;margin-inline:auto;border-radius:1.25rem}
+.medium img{width:100%;max-height:none}
 dl{margin-top:2.5rem}
 dl div{display:grid;gap:.1rem;padding-block:1.2rem;border-bottom:2px solid #e9d3ae}
 dt{font-weight:700;color:var(--basilikum)}
