@@ -1,4 +1,4 @@
-# Einladung zum weihnachtlichen Pizzabacken
+# Weihnachtliche Einladung zum Pizzabacken
 
 Seite: https://florian1990.github.io/einladung-pizza/
 

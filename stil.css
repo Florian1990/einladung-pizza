@@ -26,7 +26,7 @@ button:hover{background:var(--kaese)}
 
 .infos{background:var(--mehl);padding-bottom:4.5rem}
 .tropfen{display:block;width:100%;height:clamp(4rem,10vw,7.5rem);fill:var(--tomate);margin-top:-1px}
-.medium{margin-block:2.5rem 0}
+.medium{width:100%}
 .medium img,.medium video{display:block;width:auto;max-width:100%;height:auto;max-height:90vh;margin-inline:auto;border-radius:1.25rem}
 .medium img{width:100%;max-height:none}
 dl{margin-top:2.5rem}
@@ -44,7 +44,8 @@ footer{color:var(--mehl);padding-block:3.5rem;text-align:center}
 [hidden]{display:none!important}
 
 @media(min-width:52rem){
-  .titel .breit{grid-template-columns:1.4fr 1fr;align-items:center;text-align:left;gap:3rem;padding-block:4rem 2rem}
+  .titel .breit{grid-template-columns:1.1fr 1fr;align-items:center;text-align:left;gap:3rem;padding-block:4rem 2rem}
+  .titel .medium:not([hidden])+.baum{grid-column:1/-1;justify-self:center;width:20rem}
   .baum{width:min(25rem,100%,62vh);text-align:center}
   dl div{grid-template-columns:12rem 1fr;align-items:baseline}
   .aktion{grid-column:2}

@@ -4,7 +4,7 @@ const ANGABEN = {
   datum: "Sonntag, 18. Juli",        // z. B. "Samstag, 19. Dezember" – leer: Umfrage-Knopf oder "Verraten wir bald"
   terminumfrage: "",  // Link zur Umfrage (Doodle, Nuudel …), mit https:// – leer: kein Knopf
   uhrzeit: "",      // z. B. "ab 16 Uhr"             – leer: Zeile entfällt
-  ort: "Weihnachtsbäckerei Casa Fabritius",          // z. B. "Bei uns zu Hause"      – leer: "Verraten wir bald"
+  ort: "Casa Fabritius",          // z. B. "Bei uns zu Hause"      – leer: "Verraten wir bald"
   mitbringen: "",   // z. B. "Euren Lieblingsbelag"  – leer: Zeile entfällt
   anmeldung: "",    // z. B. "Bitte bis 12. Dezember"  – leer: Zeile entfällt
   whatsapp: "",     // Nummer mit Ländervorwahl, z. B. "491701234567" – leer: kein Knopf
