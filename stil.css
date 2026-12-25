@@ -33,6 +33,7 @@ dl div{display:grid;gap:.1rem;padding-block:1.2rem;border-bottom:2px solid #e9d3
 dt{font-weight:700;color:var(--basilikum)}
 dd{font-size:clamp(1.75rem,6.5vw,2.9rem);line-height:1.15;color:var(--tomate);overflow-wrap:anywhere}
 .knopf{margin-top:2rem;background:var(--basilikum);color:var(--mehl)}
+.aktion{font:inherit}.aktion .knopf{margin-block:.8rem .4rem}
 .knopf:focus-visible{outline-color:var(--tomate)}
 h2{font-size:clamp(2rem,7vw,3.2rem);line-height:1.1;margin-top:4rem;color:var(--basilikum)}
 ol{margin-top:1.25rem;padding-left:1.4em;display:grid;gap:.6rem;max-width:36rem;font-size:1.35rem}
@@ -45,5 +46,6 @@ footer{color:var(--mehl);padding-block:3.5rem;text-align:center}
   .titel .breit{grid-template-columns:1.4fr 1fr;align-items:center;text-align:left;gap:3rem;padding-block:4rem 2rem}
   .baum{width:min(25rem,100%,62vh);text-align:center}
   dl div{grid-template-columns:12rem 1fr;align-items:baseline}
+  .aktion{grid-column:2}
 }
 @media(prefers-reduced-motion:reduce){.mehl{display:none}.neu .belag{animation:none}}

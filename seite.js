@@ -7,6 +7,10 @@ for (const feld of ["datum", "uhrzeit", "ort", "mitbringen", "anmeldung", "gastg
   $(feld).hidden = false;
   if ($(feld).tagName === "DD") $(feld).parentElement.hidden = false;
 }
+if (/^https?:\/\//.test(ANGABEN.terminumfrage)) {
+  $("umfrage").firstElementChild.href = ANGABEN.terminumfrage;
+  $("umfrage").hidden = false;
+}
 const nummer = ANGABEN.whatsapp.replace(/\D/g, "");
 if (nummer) {
   $("whatsapp").href = `https://wa.me/${nummer}?text=${encodeURIComponent("Wir kommen gern zum Pizzabacken!")}`;
