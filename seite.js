@@ -10,6 +10,7 @@ for (const feld of ["datum", "uhrzeit", "ort", "mitbringen", "anmeldung", "gastg
 if (/^https?:\/\//.test(ANGABEN.terminumfrage)) {
   $("umfrage").firstElementChild.href = ANGABEN.terminumfrage;
   $("umfrage").hidden = false;
+  $("datum").hidden = !ANGABEN.datum;
 }
 const nummer = ANGABEN.whatsapp.replace(/\D/g, "");
 if (nummer) {

@@ -1,7 +1,7 @@
 // Hier stehen alle Angaben zur Einladung.
 // Text zwischen die Anführungszeichen schreiben, speichern, fertig.
 const ANGABEN = {
-  datum: "An einem Wochenende von Januar bis März",        // z. B. "Samstag, 19. Dezember" – leer: "Verraten wir bald"
+  datum: "",        // z. B. "Samstag, 19. Dezember" – leer: Umfrage-Knopf oder "Verraten wir bald"
   terminumfrage: "",  // Link zur Umfrage (Doodle, Nuudel …), mit https:// – leer: kein Knopf
   uhrzeit: "",      // z. B. "ab 16 Uhr"             – leer: Zeile entfällt
   ort: "Weihnachtsbäckerei Casa Fabritius",          // z. B. "Bei uns zu Hause"      – leer: "Verraten wir bald"
