@@ -1,0 +1,16 @@
+// Hier stehen alle Angaben zur Einladung.
+// Text zwischen die Anführungszeichen schreiben, speichern, fertig.
+const ANGABEN = {
+  datum: "",        // z. B. "Samstag, 19. Dezember" – leer: "Verraten wir bald"
+  uhrzeit: "",      // z. B. "ab 16 Uhr"             – leer: Zeile entfällt
+  ort: "",          // z. B. "Bei uns zu Hause"      – leer: "Verraten wir bald"
+  mitbringen: "",   // z. B. "Euren Lieblingsbelag"  – leer: Zeile entfällt
+  anmeldung: "",    // z. B. "Bitte bis 12. Dezember"  – leer: Zeile entfällt
+  whatsapp: "",     // Nummer mit Ländervorwahl, z. B. "491701234567" – leer: kein Knopf
+  gastgeber: "",    // Name(n) unter dem Gruß
+
+  // Bild oder Video: Datei in den Ordner "medien" legen und hier eintragen,
+  // z. B. "medien/pizza.jpg" oder "medien/pizza.mp4"
+  medium: "",
+  mediumBeschreibung: "",  // kurz, was zu sehen ist (für Screenreader)
+};
